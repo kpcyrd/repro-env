@@ -11,8 +11,8 @@ use std::env;
 use std::path::Path;
 use std::time::Duration;
 use tempfile::TempDir;
-use time::format_description::well_known;
 use time::OffsetDateTime;
+use time::format_description::well_known;
 use tokio::fs;
 
 #[derive(Debug, PartialEq, Default)]
@@ -187,10 +187,10 @@ pub async fn build(build: &args::Build) -> Result<()> {
 
     // load lockfile
     let (manifest, lockfile) = build.load_files().await?;
-    if let Some(manifest) = &manifest {
-        if let Err(err) = manifest.satisfied_by(&lockfile) {
-            warn!("Lockfile might be out-of-sync: {err:#}");
-        }
+    if let Some(manifest) = &manifest
+        && let Err(err) = manifest.satisfied_by(&lockfile)
+    {
+        warn!("Lockfile might be out-of-sync: {err:#}");
     }
 
     // mount current directory into container

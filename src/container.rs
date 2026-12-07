@@ -92,10 +92,10 @@ where
     let mut child = cmd.spawn().context("Failed to execute podman binary")?;
 
     // write to stdin (if configured)
-    if let Some(buf) = &config.stdin {
-        if let Some(mut stdin) = child.stdin.take() {
-            stdin.write_all(buf).await?;
-        }
+    if let Some(buf) = &config.stdin
+        && let Some(mut stdin) = child.stdin.take()
+    {
+        stdin.write_all(buf).await?;
     }
 
     // wait for the process to exit
@@ -393,7 +393,9 @@ pub async fn test_for_unprivileged_userns_clone() -> Result<()> {
         match tokio::fs::read("/proc/sys/kernel/unprivileged_userns_clone").await {
             Ok(buf) => {
                 if buf == b"0\n" {
-                    warn!("User namespaces are not enabled in /proc/sys/kernel/unprivileged_userns_clone")
+                    warn!(
+                        "User namespaces are not enabled in /proc/sys/kernel/unprivileged_userns_clone"
+                    )
                 }
             }
             Err(err) => warn!(

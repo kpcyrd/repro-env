@@ -1,8 +1,8 @@
 use crate::errors::*;
 use crate::lockfile::PackageLock;
 use data_encoding::BASE64;
-use sequoia_openpgp::parse::{PacketParser, PacketParserResult, Parse};
 use sequoia_openpgp::Packet;
+use sequoia_openpgp::parse::{PacketParser, PacketParserResult, Parse};
 use std::cmp;
 use std::time;
 use std::time::SystemTime;

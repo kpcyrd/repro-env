@@ -145,9 +145,10 @@ mod tests {
         };
         assert!(dir.sha256_path("").is_err());
         assert!(dir.sha256_path("ffff").is_err());
-        assert!(dir
-            .sha256_path("////////////////////////////////////////////////////////////////")
-            .is_err());
+        assert!(
+            dir.sha256_path("////////////////////////////////////////////////////////////////")
+                .is_err()
+        );
 
         let path = dir
             .sha256_path("ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff")

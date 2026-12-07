@@ -318,7 +318,8 @@ pub async fn resolve_dependencies(
             let sha1 = hex::encode(&calculate_checksum_for_apk(&buf)?);
 
             if sha1 != pkg.checksum {
-                bail!("Downloaded package (checksum={sha1:?} does not match checksum in APKINDEX (checksum={:?})",
+                bail!(
+                    "Downloaded package (checksum={sha1:?} does not match checksum in APKINDEX (checksum={:?})",
                     pkg.checksum
                 );
             }

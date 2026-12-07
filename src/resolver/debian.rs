@@ -9,8 +9,8 @@ use serde::Deserialize;
 use sha1::Sha1;
 use sha2::{Digest, Sha256};
 use std::collections::HashMap;
-use std::io::prelude::*;
 use std::io::Lines;
+use std::io::prelude::*;
 use tokio::fs;
 
 #[derive(Debug, Deserialize)]
@@ -94,7 +94,9 @@ impl PkgDatabase {
             if let Some(old) = old {
                 // it's only a problem if they differ
                 if old != new {
-                    bail!("Filename is not unique in package database: filename={filename:?}, old={old:?}, new={new:?}");
+                    bail!(
+                        "Filename is not unique in package database: filename={filename:?}, old={old:?}, new={new:?}"
+                    );
                 }
             }
         }
