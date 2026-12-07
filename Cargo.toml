@@ -33,7 +33,7 @@ log = "0.4.19"
 lz4_flex = "0.14"
 lzma-rs = "0.3.0"
 memchr = "2.5.0"
-nix = { version = "0.31", default-features = false, features = ["sched"] }
+nix = { version = "0.32", default-features = false, features = ["sched"] }
 peekread = "0.1.1"
 reqwest = { version = "0.13", features = ["rustls", "socks", "stream"], default-features = false }
 ruzstd = "0.9"

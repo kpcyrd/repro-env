@@ -1,29 +1,53 @@
 [container]
-image = "docker.io/library/archlinux@sha256:823e937464d1528b306a8e1137ef406b9c56e5fee43c7a19e93684d554af74e1"
+image = "docker.io/library/archlinux@sha256:5d5afbcdeaddc1d57f4ac5dcd65d71d9f4d68469aec2e5398ca9d1406548abc8"
+
+[[package]]
+name = "archlinux-keyring"
+version = "20261204-1"
+system = "archlinux"
+url = "https://archive.archlinux.org/packages/a/archlinux-keyring/archlinux-keyring-20261204-1-any.pkg.tar.zst"
+sha256 = "adddf1ca7b3f89731c9821b6dad9f69c438a407bc977ff43c16f7d0cfc1d3303"
+signature = "iHUEABYKAB0WIQQEKYl95fO9rFN6MGltQr3RFuAGjwUCaxKpLAAKCRBtQr3RFuAGj8X8AQDzS1xGxseVEbiDscu/kkKR/QcwQX6ovV8iexYpOAJG9gEA1AU8EgV7qAbaxWP1ktS5Vd1SIc2c0oy/V3Rh7cLKgwo="
+
+[[package]]
+name = "audit"
+version = "4.2.2-1"
+system = "archlinux"
+url = "https://archive.archlinux.org/packages/a/audit/audit-4.2.2-1-x86_64.pkg.tar.zst"
+sha256 = "139966b68255f8b47a8b4d6a1c26da8ccae8ad3fc0851ea25c12a93c28fdda51"
+signature = "iHUEABYKAB0WIQRizHP4hOUpV7L92IObeih9mi7GCAUCaxG2uQAKCRCbeih9mi7GCI9xAP4lxPRloOrvFA+1EibMomxayK/Z+UCvLuD+ExoMa6RJ6wEAgfmynRVZr0MOhSMQ0jU7H+bNk7xRAt3gmzqEUG6eLQE="
 
 [[package]]
 name = "ca-certificates-mozilla"
-version = "3.133-1"
+version = "3.135-1"
 system = "archlinux"
-url = "https://archive.archlinux.org/packages/c/ca-certificates-mozilla/ca-certificates-mozilla-3.133-1-x86_64.pkg.tar.zst"
-sha256 = "79cd453f56263cc36e0708c19f60dabad7ab6b2f5f9ba3c2437238e8f9b165c4"
-signature = "iHUEABYKAB0WIQSDvIiJNRtd67toQW64rAhgDxCM3wUCauuWMgAKCRC4rAhgDxCM39j1AP99Kx/U7whaHX1GNbz5q4qrN4GvEzt++evLtBE5284NzQEAxSUHpYA+6LeLYCmnYREWZNnGq4ekXs2FTWAGKQ18yAc="
+url = "https://archive.archlinux.org/packages/c/ca-certificates-mozilla/ca-certificates-mozilla-3.135-1-x86_64.pkg.tar.zst"
+sha256 = "6855410cb54b00984cf9bc99778193cb503cc0f6f1364c74fa25c841c3d75911"
+signature = "iHUEABYKAB0WIQSDvIiJNRtd67toQW64rAhgDxCM3wUCaxMa1gAKCRC4rAhgDxCM33uuAP9gdPJhxbJDsTdN8l6kVot6uLb0RHOHGMawtqEqwmJv7gEAznPmzp3L2RKujINUiR5MkNzBlUkSu7GfFG0touLbGgc="
 
 [[package]]
 name = "compiler-rt"
-version = "23.1.4-1"
+version = "23.1.5-1"
 system = "archlinux"
-url = "https://archive.archlinux.org/packages/c/compiler-rt/compiler-rt-23.1.4-1-x86_64.pkg.tar.zst"
-sha256 = "0a3f0f21a20b44fe4ab576c0ddf0038c433b780a9ab988a762fe384a6f2c017d"
-signature = "iHUEABYKAB0WIQQhkbiUMbrAqLlt6T0kR0DRfH/Q7AUCateB7gAKCRAkR0DRfH/Q7NexAP0UubwKiXXNpHDCRqm+q8xSg5w16WlrBUYzkVY30e9L6gEA7j3X7/kSmBwdlr/j0h7KR8vX/8OEK/a2VHDN6PF42Qk="
+url = "https://archive.archlinux.org/packages/c/compiler-rt/compiler-rt-23.1.5-1-x86_64.pkg.tar.zst"
+sha256 = "5c4e83cdf921a3a51e59f733bd304480644a09cdfaafd88eabb7565b044dbcd0"
+signature = "iHUEABYKAB0WIQQhkbiUMbrAqLlt6T0kR0DRfH/Q7AUCavIMNQAKCRAkR0DRfH/Q7H79AQDx4N+Fj8xw5c+Hg3+QHjuffHUacRw4KyJVEd1n9DIJVAEArVIXUc8tRwGjUAdWW/cpPeHu8Tb//mxclrcKszHGGgg="
+
+[[package]]
+name = "db5.3"
+version = "5.3.28-7"
+system = "archlinux"
+url = "https://archive.archlinux.org/packages/d/db5.3/db5.3-5.3.28-7-x86_64.pkg.tar.zst"
+sha256 = "abac3474e766fa8a36fcae945f5e8c8e818665fc41a56daff92db81cd176d389"
+signature = "iNUEABYKAH0WIQQFx3danouXdAf+COadTFqhVCbaCgUCaZIh8l8UgAAAAAAuAChpc3N1ZXItZnByQG5vdGF0aW9ucy5vcGVucGdwLmZpZnRoaG9yc2VtYW4ubmV0MDVDNzc3NUE5RThCOTc3NDA3RkUwOEU2OUQ0QzVBQTE1NDI2REEwQQAKCRCdTFqhVCbaClcoAPoDJLZfBd7ejW7ngJgPscbeeGuqCsP9OGH7/uruazjFGQD/YCN82i89aSp4i2p3+T/o6C51GMSrOscJJEL5ptcOmAU="
 
 [[package]]
 name = "expat"
-version = "2.10.0-1"
+version = "2.11.0-1"
 system = "archlinux"
-url = "https://archive.archlinux.org/packages/e/expat/expat-2.10.0-1-x86_64.pkg.tar.zst"
-sha256 = "d6abf3bcd65696164476cbe1757eb669e2c25b748d2ac22c4029301fcfca29f0"
-signature = "iHUEABYKAB0WIQRizHP4hOUpV7L92IObeih9mi7GCAUCaujXuAAKCRCbeih9mi7GCDbTAQCfS4k0wWOh9gpH+DGgOvJZvrnxjGO2zE5+v8hhearICAD9FrggFaa8oANOL5UWWlEc+c6PDcQRdCYtYppwgkWJzwI="
+url = "https://archive.archlinux.org/packages/e/expat/expat-2.11.0-1-x86_64.pkg.tar.zst"
+sha256 = "56376e57f46331bf7ebee2e0ccf2773a0683e3fff6fbd92c36613e665f4ca715"
+signature = "iQIzBAABCgAdFiEEtZcfLFwQqaCMYAMPeGxj8zDXy5IFAmsEhNkACgkQeGxj8zDXy5I4AA//WbWbIeUgC5OJsff7RYdM3yuNCdiGp1zahn432fA15W0OefcYx64NdL/rdfdnRt1eePTVYo5YiKzCygPgCGKsd98xxLdHmCC7X62+arFJF6qy5IRiGJEPzRH4A+6dFf20AHbMNOJlGLj66lXGtZE8q65afnfiDME225wywLJaFwwx3pcMX0v7WkzJfKwD5/Gtghq7DXnsd+kfsBj2d+8QC4i9+vNhbJsz847rukFfASf/1ch0ZUgainWNfmKYpdBojFhppVgccwcDp8LSvi/fl401Z/rcMDI7oFKbmx8otGtgjXtBR13RNtXkYsvXkt5O2qdrGAYvbKaEQdmjYmLv3veDhQavN45D5CXXlXydFASrT771vcGFjHO7ocSpXasSq0n4PPzcD51TWc5TPNcisut5HRfvm40mpj5cWjjTsiArGKnkaQYKTOvvTiee6L1Jl7CGwRngTtSRMbT9UbBXAyuWvjtV1FUUd1AltvujZ1CgsmZBOkdD2+qEXIjNeBc2C9w5xDKSKELIVKfN5OrCvelq6GvzKiglJWwH40hptix32ngxLuZQaYQQUXeE6kOHJxULvyWL3PX6f4+3XqE4jv3XncWS1dn4tEuy/0Tgs8jpJEWGpDdaDgHFUwN3k+BgOPjfL1imRSgzd9FVpvS8ZYTVnGwFa8zZ8t6yYaL/0z4="
 
 [[package]]
 name = "gc"
@@ -43,11 +67,19 @@ signature = "iNUEABYKAH0WIQQFx3danouXdAf+COadTFqhVCbaCgUCanpCXF8UgAAAAAAuAChpc3N
 
 [[package]]
 name = "guile"
-version = "3.0.11-1"
+version = "3.0.12-1"
 system = "archlinux"
-url = "https://archive.archlinux.org/packages/g/guile/guile-3.0.11-1-x86_64.pkg.tar.zst"
-sha256 = "dbc4c775e0474a5ac8784aab95a77f6fd23ebc930abea34c7a5e0f83dd00873d"
-signature = "iNUEABYKAH0WIQQFx3danouXdAf+COadTFqhVCbaCgUCaS4I218UgAAAAAAuAChpc3N1ZXItZnByQG5vdGF0aW9ucy5vcGVucGdwLmZpZnRoaG9yc2VtYW4ubmV0MDVDNzc3NUE5RThCOTc3NDA3RkUwOEU2OUQ0QzVBQTE1NDI2REEwQQAKCRCdTFqhVCbaCjiKAQCqa5N4msMDL6n3cQiVw8Cs1Jlda8Gtsf2O19E55qxHWQEA/Rl+8nsXY1xsUedEIo1DwVhhaLvCEafsKjFk4d4mMwU="
+url = "https://archive.archlinux.org/packages/g/guile/guile-3.0.12-1-x86_64.pkg.tar.zst"
+sha256 = "e97bf2ab63df92f91a4b3d34a4f25fa5f504573430647586e1e37fa3ed1f4f8d"
+signature = "iNUEABYKAH0WIQQFx3danouXdAf+COadTFqhVCbaCgUCaw9JRV8UgAAAAAAuAChpc3N1ZXItZnByQG5vdGF0aW9ucy5vcGVucGdwLmZpZnRoaG9yc2VtYW4ubmV0MDVDNzc3NUE5RThCOTc3NDA3RkUwOEU2OUQ0QzVBQTE1NDI2REEwQQAKCRCdTFqhVCbaCgnZAP93XSoGdyYm4t1BZn0aBHbIwpeNN/5fys/PWe9yB2W3NgD/bgaB0im/K6mkeSavjrAE8fibvklXrT77N/Q5t0XiwAU="
+
+[[package]]
+name = "libcap-ng"
+version = "1.0-1"
+system = "archlinux"
+url = "https://archive.archlinux.org/packages/l/libcap-ng/libcap-ng-1.0-1-x86_64.pkg.tar.zst"
+sha256 = "df8b527046626a5d7365c63d02d5183ac6ed8ea6d190f7a3ab65c624e29a2d35"
+signature = "iHUEABYKAB0WIQRizHP4hOUpV7L92IObeih9mi7GCAUCaw/ydAAKCRCbeih9mi7GCOb/AP9JUxuYAhCj3NLwpAD7bQI3volGPlGRriRSPgz7YUe2rQD/aEGBjWrPmuTEjIs8jMhS9VukEjkkyJdyWaHVENl1Cgc="
 
 [[package]]
 name = "libedit"
@@ -58,12 +90,20 @@ sha256 = "70cb736e4fdee330cd0dfab45875f6ea378ae819958dd15748c300b8d7285b42"
 signature = "iQIzBAABCgAdFiEE4kC1fixGMLp2ji8m/BtUfI2BcsgFAmoI97oACgkQ/BtUfI2BcsikyQ/7B/S1MQ9uI6NeSwoCUxSh8LvJjSc0ixgimM4BsDqxYM0HGTPGXEGMqdjvCFE3duhNfmGphGqSmTGQcxiJjgKKGmzj4xW1b4M3lWoyiv98jx7kR1aRtVthXGWbVFmJKuCuUQd9iWT+h3gh5QHVKib122FAWuWnWgXrXPyfYFMaY7I5nUMr8URDEYVZje5Cjx81AcavUg+6nAQyeH4hDxgsVhvyhqBNzfodN6v/1oV50jaayMs4QvU/CXQL2lnXB1NjMcTJMdYDJ0mXaLHEqYwUj6evQEXlkqlakG32OJ9uQBojYLpATpCheWxqDmjsoRwIay/EGmyYJVvzzqx21bmP5VtAKz63LIQTHqNAZS06hjF65+NYnjFGcwGdWE6FD1DAXWKM/K0KP+tjFg9i7DqwSK578Q6GdLCPty3Jjn7PlaOs9Qt1ysWOOVym3RRAI8isAb+33uCodqhgh5+i52sHhxZDJC9tLju+ESVKWceOschHx9GBz/K6jLa+/xodsEdv/G2J8U1WgIrty2tVWwsy0OaWghLEgx/6yNO09+/D9CYNOukBebOnLiiCQFtkjI6Aj+YiT9LKbf204trvzgWqc0huMrkh80ZcvEt3Rc9MQciuQCyFIy6FF/Pva02PXi0D42S1trgkmnMmLHLP0RGkqKPxdKrofibe5D0Uucyaaus="
 
 [[package]]
-name = "libgit2"
-version = "1:1.9.7-1"
+name = "libffi"
+version = "3.8.3-1"
 system = "archlinux"
-url = "https://archive.archlinux.org/packages/l/libgit2/libgit2-1:1.9.7-1-x86_64.pkg.tar.zst"
-sha256 = "8968269a65683c87c0edde6d9e45844939770a6f1cccc3678849fd8fe7124223"
-signature = "iQIzBAABCgAdFiEELjbYYgIhSC/EXLfyqRdkdZMmtEAFAmp/HyMACgkQqRdkdZMmtECmsw//S3IplRIaOdMQ2gDZFHBP7mkTGv/eU7Ja+IlL/egxp7QxSxeymhqBzPFAlIG3qAG0bt4IEuZmCjV1poEE9pLl9sJX57WTxSJS4aAdt+Sqvl75P2Vc79cOkKID7YMhW54qJE91Yx9HgN5nE5lpNQXUqtY6/pMMk8tRJh3Im0TougpVcTuQiDsBakIvVxtRxDVYQjNjYo6Hq94lZuAR+ivGE/5NN8Q6V+RoopmSsyiAAZSs5VZ7ZBLm3kyFFaSS4cWdkpxUdQGo41OvUHW8+bTKDNVI1wON8TIR/zZi4x3KjkABp9sQytwEYnqvkQptYahd610pt4viQUFrWgKDDIF/qL+LATMDVVX4zGX3EhFqZQL3Jb6QMG6m3XABoYo1Qnklc3dy2YFSVgH81jDowq8QYhZOhhg45qc9OMZeXY0v/8EIXZZCLwkO4jBbb5dpudN+mZCHDT1ZG8RcEHA7FThDYagLyz66lHbUUk1IWmGh2Mk5TfZFFtuMxhyu42/LhXBUaFfgW7+oDLL4kQBC+tpZWq4U/vmd1fi24yuuOAK9N5CBn7Ui/BhPw403MBk82nDOHB7NH3d2SJu1qIgtyU0TUZQNtjOeeB1237xr3QbSDG/+zdJcMb2hlKRqUSljhxWmnU8o2ZFc5XYAoV99OmzdNwJ633k2AWjN2netoO1n5Bw="
+url = "https://archive.archlinux.org/packages/l/libffi/libffi-3.8.3-1-x86_64.pkg.tar.zst"
+sha256 = "d6711cc887a99b09f6d925f38a22290c44d3742bc897a8c1f2102c4d8025bc40"
+signature = "iHUEABYKAB0WIQRizHP4hOUpV7L92IObeih9mi7GCAUCaxLhPQAKCRCbeih9mi7GCLEAAP97y4VWxxHbN2QxbzedBIqKpGdvxOYImQwMbvNXeE0JhAD/fyF8pX5AxACkyGEcqbOp3ykvpstTuhFz72SZJw2wgQQ="
+
+[[package]]
+name = "libgit2"
+version = "1:1.9.7-2"
+system = "archlinux"
+url = "https://archive.archlinux.org/packages/l/libgit2/libgit2-1:1.9.7-2-x86_64.pkg.tar.zst"
+sha256 = "24f4792756a139075750df9395c0d0486f4755fc8b434fcf8f4b99bb79b13634"
+signature = "iQEzBAABCgAdFiEEFRnVq6Zb9vwrc8dWek52CV2KUuQFAmrc7yAACgkQek52CV2KUuT1wgf/c4DQNgsChLJgdyGLHyG4/OgOulqsqoAjagRwpva6jplGDb2NBzrQsp8nF7hIztyT/mkDGndDhiqJciQqhOy/DhVfcWnTwpOLlz3OzQUcCgN0CuZzCDwI4b7aY+sDx4i0uXJqUzEzuxTDvyZN9yoG7qNSjd3/G5PhtpszKAsGHGIsrAuDJTHgsqYUhqku/VIyR1ujMR2dmbn35Yi3OP5lDJ1cKJ7/Y3mmqdy+OE13dzzNnWD198Zo377Da7xWahUHtyVqDM44iXUWBoMxCnu3IPfRolRq+71oUSrfPv3aN1rXlcIOrgSKTj/VpjFfLuiSb7ptJdQa5Bj/Q1F4c9V1CQ=="
 
 [[package]]
 name = "libisl"
@@ -82,36 +122,28 @@ sha256 = "880bdba957ebe5136449c7b61821e92628d7bdd43f370e5a0818d229372d3851"
 signature = "iQEzBAABCgAdFiEEFRnVq6Zb9vwrc8dWek52CV2KUuQFAmnhAlsACgkQek52CV2KUuSBcgf9E61NpAV+F+wHPlOgZOT9yurZAhQwUNd4SRQkNEFrbyMJ1C3Bu9vUayr05Q+MxeQ8/J0W5aACrWSOEAtvYlu9vfmzbn7/S9rHtH9fmvmj46hZemo48cVTq9YTQA1Doe5e9j3DTOWdEsWv7XCMSIXGI2RdIXYB+TH1DLNi7B95EwDySH7SpznjH+SGv9ttVMsmAChRbGR3fIVi6hz6OgSGErFJJmTI5jwt06U6L7Yhl/4ybvYXuh1DGhdFpNhJBGLcYmQhBhv3OGa2dwj051fEjneL2PK80u4nmc+3dP7cOW3pY8jBDpOVfRvnAwiY/NuJMK1YK3iFd3YbYQnuu1D2cQ=="
 
 [[package]]
-name = "libnghttp2"
-version = "1.71.0-1"
+name = "libpcap"
+version = "1.11.1-1"
 system = "archlinux"
-url = "https://archive.archlinux.org/packages/l/libnghttp2/libnghttp2-1.71.0-1-x86_64.pkg.tar.zst"
-sha256 = "7eb61dcea3be052396ad596f546ff036802a62471e9b940f99764cae1acf31bd"
-signature = "iHUEABYKAB0WIQQEKYl95fO9rFN6MGltQr3RFuAGjwUCauiOQwAKCRBtQr3RFuAGj6XZAP9kHoMXh4usxu+2/hPPQ7ziGvudZmveFGEaVlQilcRsAQD/dF91lsOVJjpO8WSphjgCYF55cQcu0r5N389O1K4bsgw="
+url = "https://archive.archlinux.org/packages/l/libpcap/libpcap-1.11.1-1-x86_64.pkg.tar.zst"
+sha256 = "70482ef1b1a33f0b465f7eba7b7aea3fc7fdd0f3f5b3ef3f442fdbbbfda763dd"
+signature = "iHUEABYKAB0WIQRizHP4hOUpV7L92IObeih9mi7GCAUCaw/3ygAKCRCbeih9mi7GCMaDAQC9oS5dwNmmbQuYGvWk9G++OW+azFiviQCnBIHfOCmwaQD+Pgcib732yGYj6QuR6JKIr75/IY2g8l7XmoRAowMEMQs="
 
 [[package]]
-name = "libnghttp3"
-version = "1.19.0-1"
+name = "libunistring"
+version = "1.5-1"
 system = "archlinux"
-url = "https://archive.archlinux.org/packages/l/libnghttp3/libnghttp3-1.19.0-1-x86_64.pkg.tar.zst"
-sha256 = "76f4c2d5059ee5f39ffa737108207b1156ab49d57d9c7e567d0a02d7dd9c2978"
-signature = "iHUEABYKAB0WIQQEKYl95fO9rFN6MGltQr3RFuAGjwUCauiOSQAKCRBtQr3RFuAGj1cbAQC9x8qSfhfPidpD33gslevhmjeA0DS6kDZxKl7yL0DpjQD/XpbC0WUFSOhfLzcBo8sXM0VBAkQRObW4Vp3PglLfTgE="
-
-[[package]]
-name = "libngtcp2"
-version = "1.26.0-1"
-system = "archlinux"
-url = "https://archive.archlinux.org/packages/l/libngtcp2/libngtcp2-1.26.0-1-x86_64.pkg.tar.zst"
-sha256 = "f3978ec93e88d3c1b78cf2bd07c5667f3cffe919482621233d91ad3ef93a3f6f"
-signature = "iHUEABYKAB0WIQQEKYl95fO9rFN6MGltQr3RFuAGjwUCauiOUwAKCRBtQr3RFuAGj8eGAQCNyhpSjfuNv+t4ijs3uR3aL9qXEFu1b1QNypyIw3YC4wD7BALjxOs6yXA7d4Rm+EVsl9rsEVCtSitEwyTpKwtkzgc="
+url = "https://archive.archlinux.org/packages/l/libunistring/libunistring-1.5-1-x86_64.pkg.tar.zst"
+sha256 = "9c3d80e025bad5e7ae89df3d6af60296768ba62fb132c720aa5dfe677feae663"
+signature = "iQIzBAABCgAdFiEEtZcfLFwQqaCMYAMPeGxj8zDXy5IFAmr9u24ACgkQeGxj8zDXy5KaQBAAk/LOVNNsXwCmQdw5z2RRX8sxbNPjBOhM503FCMWz9gNcDbuVA4SAvfV9nWdwtSwTIevIwANKwij0uQVOknH0SaqLO4jyRDu++8CvcPsnPevE6rf2ceQ70dAcrd2W/JBURxtTORG9G9lYOUd+n6gvRIq+MXQ9GkWoon8+bI4GjxTwJwC2yYN6uu+9hIpkjIEnc1UmQsoEGlIGUv+6mT8TCyqdt78lJQwXyJxzG6r6O4ddiSfTz69oDP5C5l6nA0k4DHFHOEjcH28HAvoVe8jSu3D7CtU0IiUrLh4ic9/62dR78UmUEvuRxz+8PXTQZ914fP11KAeVB9eo/tXFk8iPgIVkRxQr2vM/bUOd4XbvTnETlovBewd+tQqEkMM+qKTHSDNs1V3nL0c+AzzWUkQr+MZtgkLf1m8ein/0ZwJjQCBWMxiwhvB4jHmOfWYQFfuL1dJUx9iPlyS5G9J9kZNAIk9bmQ0K7msnFPu6j6gDGJntRjcM13iU0yVpEs5fUcioNC/f+FHmlq1XhDn6b0roxFLESfzitcOHEKg3Kt+q/U9Fs8dw99hBNGOgbvOJ3daT/mqOKRgrRlN5AREOuuvhCfj5snEf1gr4ltmSZ+fPOmHMllxy8Ji/96JlcIL8UnXyTwuYQYJEPRhXQWcyg0jsyotczqBj8M9c5hVl7QY8rJU="
 
 [[package]]
 name = "lld"
-version = "23.1.4-1"
+version = "23.1.5-1"
 system = "archlinux"
-url = "https://archive.archlinux.org/packages/l/lld/lld-23.1.4-1-x86_64.pkg.tar.zst"
-sha256 = "ee0d30ba61239e72c07176f936e16d77f65857d22d2b9d9a7c03c58e9d8a5a40"
-signature = "iHUEABYKAB0WIQQhkbiUMbrAqLlt6T0kR0DRfH/Q7AUCateB7gAKCRAkR0DRfH/Q7BkCAQC9cEoKHsNF2atvUk9tcxpHvoIyXFMzZMEoHZLaBgS3BgEAiw5IAf5v27NQtC045A01o7NeQFJKNhzBm8g58UjtuwA="
+url = "https://archive.archlinux.org/packages/l/lld/lld-23.1.5-1-x86_64.pkg.tar.zst"
+sha256 = "48f8e5b8c14b30bfb8a22a67303b1fa4204535f0793a386432a57227d3d2ecb2"
+signature = "iHUEABYKAB0WIQQhkbiUMbrAqLlt6T0kR0DRfH/Q7AUCavIMNQAKCRAkR0DRfH/Q7Fi5AQD7nwlM4xVFXbPgfs4V5krWzWjWE2tkRWSLZ3GkURbq5AEAukvDWHg31EhaoPUzxsU5RxOSd/Iriyww9bKUlU1yXgs="
 
 [[package]]
 name = "llhttp"
@@ -122,20 +154,28 @@ sha256 = "e93332a577aacebdef11d0626df9a4f45dd6468187309693ccaa8de1547dc71c"
 signature = "iQIzBAABCgAdFiEEsNZSlUdmBrcfDG+CqF6BHrTKLggFAmmQzoAACgkQqF6BHrTKLgjUNw/+KlDsMf3ITF8QKgoEMWg57td+bZVbLijaRgOWlbJozcO76Ri8mOhCOv+mIpT/H44upsBeCHkooYi1YmV48m7vLbtBPcqKpr5d1+ccfh3BTzPZXZacw5jUASifAD84M2w4g2GrvrfUn4lFvy8WAYWUmYLEKdMIXVR9abV0M+B8yrNxgeyPzbHHlleJ9tGHHVuTV99GbRsA5HktkrknfoLKZnzMt+jk1uqhqLAPZaSJ41oFwhRyEkCXqOUb2kEqlSJo6Y94n/ipy50pk04RjiB5D75VTm/lJHPBFOIH/bA20K/G15EBH7ql7D9M/tFWaBWaErlTSKf/hT+x8NIf913dcnCxzDBwinMUnrsiJJyp4gSa+dRKgu6BOuF5z35neZVLYHNtyhQmWGzMc0J6w0mhLFqglhEFen+G9NMTfhu9agvxHAZKgA3hnZEsBs09F6XvgZN5jA23pNUKL+lw0hBd6zgPM5yILHVXsBPgGuwr7NjvfBKx10z/uHRz+Jtvm0r5KSTlq4pwz1sWNoSwKQN/2Hb8YdEw1DLoxYXSpDcDtPhUGqZz4wExfFoC+Qo2M1hp7zRTRrRkwf9S8Lnx7IxEX9Qv0miqoJTEkB0TnIsLlg2sT9AISOMHbB6eMyPLscS/PYB3QzJ4uv5RMQx1zJ7GuY7XahJGYY0moYFfcrWFoSw="
 
 [[package]]
-name = "llvm-libs"
-version = "23.1.4-1"
+name = "llvm"
+version = "23.1.5-1"
 system = "archlinux"
-url = "https://archive.archlinux.org/packages/l/llvm-libs/llvm-libs-23.1.4-1-x86_64.pkg.tar.zst"
-sha256 = "033a4c9b70686f2dca142087961add7db81ae816d85eb060bee91d05461ec5bd"
-signature = "iHUEABYKAB0WIQQhkbiUMbrAqLlt6T0kR0DRfH/Q7AUCateB7QAKCRAkR0DRfH/Q7KG/AP9OKns9pnmwHZW+aUxeboKLoR1/FMkhgBzuYtFbDUkeJAEAk4hsW1fT6rGTi2R0lk/V3RsxhGY61PMrZnHkzKB6XgE="
+url = "https://archive.archlinux.org/packages/l/llvm/llvm-23.1.5-1-x86_64.pkg.tar.zst"
+sha256 = "0fd7df891e40b2c09f82e9bbce742ba984580da70ec5a4aa467e3349f1c4feea"
+signature = "iHUEABYKAB0WIQQhkbiUMbrAqLlt6T0kR0DRfH/Q7AUCavIMNQAKCRAkR0DRfH/Q7E1OAP0eGBp8tEZcVWRAEYHR7+mSCK4Niffhlo3TxvRiePdVzAEA2iTptPCu4mz/sy+pv/viBRgh5ArXUg5FiEgG7HDXQQU="
 
 [[package]]
-name = "lz4"
-version = "1:1.11.0-1"
+name = "llvm-libs"
+version = "23.1.5-1"
 system = "archlinux"
-url = "https://archive.archlinux.org/packages/l/lz4/lz4-1:1.11.0-1-x86_64.pkg.tar.zst"
-sha256 = "756746827d4a1507d59fc1cdc8baf0182e3f6189a80648e61d7172c5477d937b"
-signature = "iNUEABYKAH0WIQQFx3danouXdAf+COadTFqhVCbaCgUCautYpV8UgAAAAAAuAChpc3N1ZXItZnByQG5vdGF0aW9ucy5vcGVucGdwLmZpZnRoaG9yc2VtYW4ubmV0MDVDNzc3NUE5RThCOTc3NDA3RkUwOEU2OUQ0QzVBQTE1NDI2REEwQQAKCRCdTFqhVCbaCnWiAP9DBmMiTTaRYckPJq+fTrhWsl/FWEFNlkDkkIQy7LCgjgEA8MOXZwafdtKjOsl6CD8xgtfYTjXV7UHZ6mTruLmJ2QE="
+url = "https://archive.archlinux.org/packages/l/llvm-libs/llvm-libs-23.1.5-1-x86_64.pkg.tar.zst"
+sha256 = "5c9613f1d807d4f5b0d9ae9d70163026732ce12934b9d891d28922036ccebdcb"
+signature = "iHUEABYKAB0WIQQhkbiUMbrAqLlt6T0kR0DRfH/Q7AUCavIMNQAKCRAkR0DRfH/Q7MpWAQDbUGjaMx0376f7Ab9MH2vtlK1Js6sHSZjYR+ATbyzexAEAxlt+wiBXQznAgUNHWwU/MSzWpb7j/Y4ybiHxTGo8vAs="
+
+[[package]]
+name = "llvm-lit"
+version = "23.1.5-1"
+system = "archlinux"
+url = "https://archive.archlinux.org/packages/l/llvm-lit/llvm-lit-23.1.5-1-x86_64.pkg.tar.zst"
+sha256 = "19cf93b2ad8d16589cdb18fdbfd02971ab2020bf881efc0b27282406ddf57ea2"
+signature = "iHUEABYKAB0WIQQhkbiUMbrAqLlt6T0kR0DRfH/Q7AUCavIMNQAKCRAkR0DRfH/Q7BdoAP0W9Xnl2zvThvgCI+dSnFX8aHV5YL6ybc01CC26K0D0cwEAwDdBQbq9TfAbHrs0cQOy+Bbdn+iP4D1tbRXurm7Qbwo="
 
 [[package]]
 name = "make"
@@ -146,6 +186,14 @@ sha256 = "b03efac9175b986a5f29302336fb1271874464644de3191e6a40079eb8cc5276"
 signature = "iQIzBAABCgAdFiEELjbYYgIhSC/EXLfyqRdkdZMmtEAFAmnaRRkACgkQqRdkdZMmtEDRLA/7BjiS9bh2OQqIhpLnFJSSPNtxSHbFHBoKPsIkXrEj7zSBZ/CX2ze1PlDMs6su0PQ4BYMtsq31c+UnUxO8Ux20a8VWwywpZcLzLgOsLLqAuDmsBr8VavsrIzNIo78S/ua2qnQ0nYNp/N/YXH+dHBcPTvuypqt6gRWWmm9UrG2co4GI3qIqBLR2ZKimrrIA6zqNcllmxJXPycRF006ovr3tikcBy6mh7AONXncyYPFqk+u3/+W49VEtY2XEK+Nu4+fSdU5+Z2STFu61yPXZbBz7b3Mt7TTVTlGmyBbPXCeyy6LaN6xnbzZDuySOdGg9jLKxs5OgYiDhh4rODRZmk6HhYFkl/uQjWU+zdKAuHARHLmzlwdVZUDm3NP0vWNvEeqxtDLPGmp8S6aOJPvwA17cyMx69jGtBtab7dcJem5EmO0GkGsTmu/tU/7XVu6dzK3TmentSKAH+dBJNg23R37diIddGuLZQjxeMMsjp9F9cD7kSWQTbuVKPBsjv95jfhlNPYirCGL/l2iMz9XO7W2f6HQlXingZVAynSnPeGkW2crEMyIdlOmFZZvi/fArhQWtWyFa08MjbcTPxEuVJKFLEbYA6Es86hnxkD8Cy4G/pUY0gwgUA9i88kHEEVmC5VCutO/y51ogFJvV6zpEIkSjVrYwJ2lx7vIlN9IdRspA1Xe0="
 
 [[package]]
+name = "mpdecimal"
+version = "4.0.1-3"
+system = "archlinux"
+url = "https://archive.archlinux.org/packages/m/mpdecimal/mpdecimal-4.0.1-3-x86_64.pkg.tar.zst"
+sha256 = "8679f71ed9a982c91883adfaaf0f87a1b74d92d4060283180c4a105a6c7afb19"
+signature = "iQEzBAABCgAdFiEE5JnHn1PJalTlcv7hwGCGM3xQdz4FAmm1krgACgkQwGCGM3xQdz5PhAgAk1TU9hL2Wk1PmX5duykgL8B8YtbQtyVX/PAtx0/6KO+wXYq3O3mFMORfdjwDn+gjCNj3nCESXnm0+Jul7bqkhhkn/j+MhXWz/GQp1EuS/5Qrna+3A5x4hN8zXyKcqZcy5D6jqEYg9Px2yOGKJKSaY8lIiPhoOYTX9S8dMdijfZE1+kU9hJi91kuRARSoy7z7bMvA/13I03NHe1gE/w4D9WTspAsFetQnrw0xDkM6xVFHAV3PVHjH8VVNXON5c1A8p7ViqXfGrU/PQShTWlFkgyK/5mimDHMlL5S7hD7BKz6Ee++rGWYa7pldkU71dzqTGTdfPFmlmcAV+BZZsy/SIg=="
+
+[[package]]
 name = "musl"
 version = "1.2.6-2"
 system = "archlinux"
@@ -154,33 +202,65 @@ sha256 = "476173e159e6eafb918bbeb804e322b51d2ad8cdd64ffb577e180d8ebfb3942c"
 signature = "iQIzBAABCgAdFiEExdKm4O0tEcZrn6KjBjE5EQV91agFAmqgKpkACgkQBjE5EQV91aicAA/9ETAKz8dtFX7OpsmZGlCypujrQuohtA0Q0UXXWJT0/u9qtOzB1B3rI96a8jsQn3M5atvVv3THb4cTfSTAv6T9eCRxFYdLvr4gjgr+GKzBUdUlV0zI207AQAMVDqqT1IEWIp0AtdFSV1AckqSzJzn9VjNU+FkRVabo2oo2VjmCnjFTAuP+Vi2Ir3XVy+drj7Bp+ptkmG1YB9g3SwPzqm1k4h6ca7sZCbjFaRFuMPrqmK03rIEIGcy3AuvUFU5UsA04ipPLiCAfKQ5Ou4fj7wJez4S41dcKV1Kub17PNMfMlInEipvB6HqU/dJGfBDUEWSKkpGwZW1F+y7F5TFeH4D8YggP4IiGB7PMYjwRBYx67WAQgvg+QqPUoRuUv+kSlU0Ud5eroHh/7IdcN9N/Ay1jxTN/120Tn4QSSHmIUxgQRkxpPz+hEAW9Fu68nP7eRAdpOoFGWOjXqXPl+FRBnWe/Pary5C1Mbb0/QSfX95fe7xNTVyZto+0XLSd4H6d1kHd2GH86vCvTt2xktJx7FYOdRCugbPthmRa9HhpdC+ch8BJAHknuWEDJOTku/jHXr4P1s+5xIfm5ua/4bEbizvDkRArTcRuctnkML3uRLKhsq7UR3NhoZR3sjTLoLFjG6dP2meSMyvcVV/LoY1eI3fGxD6X6c2UNRPep1S9XQ2zRJAc="
 
 [[package]]
-name = "rust"
-version = "1:1.99.1-1"
+name = "openssl"
+version = "4.1.1-1"
 system = "archlinux"
-url = "https://archive.archlinux.org/packages/r/rust/rust-1:1.99.1-1-x86_64.pkg.tar.zst"
-sha256 = "d81d9152170af841156c114fed543dc2e3d71f681bb786737cd8c0c015a93672"
-signature = "iHUEABYKAB0WIQSDvIiJNRtd67toQW64rAhgDxCM3wUCatFtFgAKCRC4rAhgDxCM38i/AP92Y7jkg3nXtkY+GbBtT7VzQOaVMT5gyxLWN3b8F69QawEA4vB/UvVn9FjZ6gJwcFLiP2Ikx/gcuu1GHsmVI+htFQM="
+url = "https://archive.archlinux.org/packages/o/openssl/openssl-4.1.1-1-x86_64.pkg.tar.zst"
+sha256 = "bcacca8db9a301e33791efa8405daddec9de78c3b046b9633d5d1516b1aa0dd1"
+signature = "iHUEABYKAB0WIQQ+gMoai4n2nLpX2Yp2pe+QVESaXAUCaw7q9wAKCRB2pe+QVESaXDyBAP95Dyo0ey18NLbEvpOwRIOFw4h6aRaNggugJ4KzvbplVQD/RQ4DP8O93x/Kk2R85l8tiWvD+lhA6L3JAQCUxKJ0Ogc="
+
+[[package]]
+name = "openssl-3"
+version = "3.5.10-1"
+system = "archlinux"
+url = "https://archive.archlinux.org/packages/o/openssl-3/openssl-3-3.5.10-1-x86_64.pkg.tar.zst"
+sha256 = "7a8b11b3bebb6ede03ec08b48ea15a954fc46b1f825bba9181adc1f4b82b7ca5"
+signature = "iHUEABYKAB0WIQQ+gMoai4n2nLpX2Yp2pe+QVESaXAUCaw7rZAAKCRB2pe+QVESaXPBuAQD84FxYhff/XFVm+YrgTup31q1VagM42YHpXpSZNcOLBQEAghMnWhC+kRuOuAyjTvE1cYMe04rJxO5p60CFg1fVngE="
+
+[[package]]
+name = "perl"
+version = "5.44.0-1"
+system = "archlinux"
+url = "https://archive.archlinux.org/packages/p/perl/perl-5.44.0-1-x86_64.pkg.tar.zst"
+sha256 = "f7170b9ac09dfc4d46decd5e953888a379215af0207e361bbd426efa53968c70"
+signature = "iQEzBAABCgAdFiEEFRnVq6Zb9vwrc8dWek52CV2KUuQFAmrTpKgACgkQek52CV2KUuQ4PQf/Se1j81/UOrnT4RzgmB5iArL/7rh2OFLg6OGFOmv6nknaC6euaXCKGzaewoEMSSs8VHmFE79SSM2E7TFjstWMy7Svq380YqqUJAbiKlUMRO6KobF/CJyCqpS1z/B5qz5mZh824fnvDhnF4OF35T8SFBHiqdlusnRoEtwj9R2sJrJK7+w+HTLhJPhK0pWrVXp9rwUrbUbQQSy9AzTxjwrs0Axr0a7QiwuDOnyEohmK0ZUrdu44CWAv9VPdvt+515uH/BDgzl8UxR8GePjJ1TX5Sw1hxjRyXlneojVrXlfHQXmwRy/bwzfhI0tiX29RFNMwErhtBr8FL0zm+Pb/bwk6rQ=="
+
+[[package]]
+name = "python"
+version = "3.14.10-1"
+system = "archlinux"
+url = "https://archive.archlinux.org/packages/p/python/python-3.14.10-1-x86_64.pkg.tar.zst"
+sha256 = "1e40927a3a91c0684e2dfe390eea5368d02cbc43371d6ac220e18dafbf6ec2a6"
+signature = "iQEzBAABCgAdFiEE5JnHn1PJalTlcv7hwGCGM3xQdz4FAmrresQACgkQwGCGM3xQdz5Eowf/ZJOyTfHy3X4aNW2q2Z3nsVukuwy3W7ShJn2SxzqFGHktad7l21299ut+kHTZEM1XaXlOfTKngN5cbWOcg63fC+Vci58wr6HmVkCEoWjFBAqDk14XrV+yg0xMbSbMEBCKNz8wjQnaeUq8hCluMHJW53ZO8RRCkZxaKqa9jyvqtXeur8tPWfHWnuEq702Xr0Kz3m9yNQMiW7BoNQTqJDc1LMAVUoGdH2AfxdRL3XEunyKUbe0ylpxHW0L32x73Uy6nIt5ylpxtIFDjfvKqZaevg3UU1SoBjGJAt2QVetBDytA/SAzhhuQyV60vbbVwUn8P4i4QV+fniClr1FTkM0XJ9Q=="
+
+[[package]]
+name = "rust"
+version = "1:1.100.1-1"
+system = "archlinux"
+url = "https://archive.archlinux.org/packages/r/rust/rust-1:1.100.1-1-x86_64.pkg.tar.zst"
+sha256 = "0ad611a0d46937ef2e602da5821147b39b2db35047824cf4ddcbf72c75e4156b"
+signature = "iHUEABYKAB0WIQSDvIiJNRtd67toQW64rAhgDxCM3wUCawsqOQAKCRC4rAhgDxCM33MrAQDJnvZsjbkfSUBpb975WLXIFkw2mLYYRsJ3Cph7Pr31xwD/Sb9bfisOW0Efz8NQauy7XKtXwiQLlR3fZVNN2+4KzQg="
 
 [[package]]
 name = "rust-musl"
-version = "1:1.99.1-1"
+version = "1:1.100.1-1"
 system = "archlinux"
-url = "https://archive.archlinux.org/packages/r/rust-musl/rust-musl-1:1.99.1-1-x86_64.pkg.tar.zst"
-sha256 = "30c4cadb506a3ccb10c14f681afdf30cec13a6b281b1f11610c6d0732e143084"
-signature = "iHUEABYKAB0WIQSDvIiJNRtd67toQW64rAhgDxCM3wUCatFtFwAKCRC4rAhgDxCM39fbAQCqasq4aJ5VGRUWxWuh11DaOLJHKHzwCrr8BMsWp55QXQD/Uq//d+N5taoEWt1/MUsEixFphLs+iRByo3L4HzWd+AY="
+url = "https://archive.archlinux.org/packages/r/rust-musl/rust-musl-1:1.100.1-1-x86_64.pkg.tar.zst"
+sha256 = "1a2f6d52326ad9088653a35b21842de15c9054555caf0c3d44f73abf57ea2cf0"
+signature = "iHUEABYKAB0WIQSDvIiJNRtd67toQW64rAhgDxCM3wUCawsqOQAKCRC4rAhgDxCM34tNAP9MAZCIXbzNGlg+ntqDhokAM8UzqxsfSLXsd6aqZdNqFwD/U7mNm9OGjfOhEo5jJYPsuNuYj7dpI+VK6nT6rHZ6Lg4="
 
 [[package]]
-name = "sqlite"
-version = "3.54.1-1"
+name = "shadow"
+version = "4.20.4.arch1-1"
 system = "archlinux"
-url = "https://archive.archlinux.org/packages/s/sqlite/sqlite-3.54.1-1-x86_64.pkg.tar.zst"
-sha256 = "d2584b4d8455bffe0f6acee34837f416248e624578ead28fe5b24d7ce94d1073"
-signature = "iQEzBAABCgAdFiEErcih/MFeAdRTEEGelGV6sg8qCSsFAmrmTYUACgkQlGV6sg8qCSuGEgf6AhzlR5+iaiHP30Z6YSptjLFzQEzOf7SBgr2Iyos7fV6qIxM6nxbUGbaPg/Y1aWa78rJgigSWcKSw/eR2qM8HICUNKD1M30CEDWYTBduNJ356SSod6rALUaYZkpBVP0vlVloljHM+BZxE86BhbDrhmK5TzgS7HnrP9GAM0SRI3XUAmDjP9NUehEv2oeCXXypRf7KnU6no74ZvikE67Kx3uSh+gOp4dh+KJZ+1on2RwY/NUDDufaLfylwPyecMApoWocIeT5de4zoY7E6l1uvEzNNd6o8COG65OHI7Y0FGx6YUSYsEfbQsEht5zI+6L0xCQfTggma0z0xuSw+igt/xgg=="
+url = "https://archive.archlinux.org/packages/s/shadow/shadow-4.20.4.arch1-1-x86_64.pkg.tar.zst"
+sha256 = "2825d6c16518be046d461a651deee36ab895c683359a9dacc5dd1507714ddd4e"
+signature = "iHUEABYKAB0WIQRizHP4hOUpV7L92IObeih9mi7GCAUCaws9wgAKCRCbeih9mi7GCK/zAQCiv3qquwF1J9780BiD7x3iBlnoIo6fJq7sS098tiLbDAEAu3H079bkhqV2EXOfmNEb5V8yvX0pE64X/7UcmY7+ewo="
 
 [[package]]
-name = "tzdata"
-version = "2026f-1"
+name = "xz"
+version = "5.8.5-1"
 system = "archlinux"
-url = "https://archive.archlinux.org/packages/t/tzdata/tzdata-2026f-1-x86_64.pkg.tar.zst"
-sha256 = "01436856cacfbac7eb539a25a91570f6c6a806d3bd2bfb2bcdf79e8bc49af5f4"
-signature = "iQEzBAABCgAdFiEErcih/MFeAdRTEEGelGV6sg8qCSsFAmrmS/gACgkQlGV6sg8qCSu6BAf9Hoy1PZos+Qn9ZnO5mO3ktllTGbkFCdlbB6yw6dMkkeJBH3M8kTtWvNB3nqrrAl3t4WEa+hpOtUakFwuUKLeE6wrfRM9DcpE6qWKTN6Gb8e7DgyrzhPt3QJg6npF9slB6maZ9DtwzHPNzo/QadNGM1f/mdKibtgiVV6Xk9tCM3K54YFRXiJP9lnAnoHkOG7UL5x6KHCdbOoMrCBTNFlg4MEt793sT2m2G/J5JlwcLBeLFdHswhUgclvm2/Lr7AR1XP5vh+K7ysAKunQ89jPuKh8oiVuMBdETDOKIMfLF0v93UFVWC10eP5XaXCGvPl5ONTwVp6N3xoItMivJQTFRx4Q=="
+url = "https://archive.archlinux.org/packages/x/xz/xz-5.8.5-1-x86_64.pkg.tar.zst"
+sha256 = "e2f16d6e1e8d9d72851f81b5a8a1e7c10a6340f6370227729384a6a569265228"
+signature = "iHUEABYKAB0WIQQEKYl95fO9rFN6MGltQr3RFuAGjwUCaxHOUgAKCRBtQr3RFuAGj+qyAP9HeAmKhsVI6vA/6NT1vz9b4yg6UczUaMe+4xvf/5CufAD+Jy/K8NtSknzAxnYX//NHYy3EMqaX1b0ZXIbAO50cwQg="
